@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Poppins', 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  
+  /* Midnight Nova Theme Colors */
+  --nova-bg-main: #0B0F1C;
+  --nova-sidebar: linear-gradient(180deg, #0F172A 0%, #1E293B 100%);
+  --nova-chat-container: rgba(17, 25, 40, 0.8);
+  --nova-active-chat: linear-gradient(90deg, #6366F1, #06B6D4);
+  --nova-sender-bubble: linear-gradient(135deg, #06B6D4, #3B82F6);
+  --nova-receiver-bubble: #1E293B;
+  --nova-input-bar: rgba(10, 15, 30, 0.7);
+  
+  --text-primary: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --accent-glow: #22D3EE;
+  --glow-cyan: rgba(6, 182, 212, 0.4);
+  --glow-violet: rgba(99, 102, 241, 0.4);
+}
+
+/* Midnight Nova Animated Background */
+@keyframes novaFlow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.nova-bg-animated {
+  background: linear-gradient(135deg, #0B0F1C, #0F172A, #1E293B, #0B0F1C);
+  background-size: 400% 400%;
+  animation: novaFlow 18s ease infinite;
+}
+
+/* Animated Gradient Line */
+@keyframes gradientLine {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.nova-gradient-line {
+  height: 2px;
+  background: linear-gradient(90deg, #06B6D4, #3B82F6, #6366F1, #06B6D4);
+  background-size: 200% 100%;
+  animation: gradientLine 3s linear infinite;
+}
+
+/* Glassmorphism Effect */
+.glass-nova {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(17, 25, 40, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Neon Glow Hover */
+.nova-glow-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nova-glow-hover:hover {
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.4);
+}
+
+/* Chat Item Hover */
+.nova-chat-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nova-chat-hover:hover {
+  background: rgba(99, 102, 241, 0.12);
+}
+
+/* Smooth Transitions */
+.nova-transition {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Scrollbar Styling */
+.flex-ConvoVerse::-webkit-scrollbar {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(27, 20, 65, 0.5);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #06B6D4, #4F46E5);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #3B82F6, #06B6D4);
+}
+
+/* Fade In Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}
